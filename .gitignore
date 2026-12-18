@@ -1,0 +1,9 @@
+workspace/
+dist/
+*.zip
+*.skill
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.env
